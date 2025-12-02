@@ -1,0 +1,34 @@
+# Flutter/Dart
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+pubspec.lock
+
+# iOS
+ios/Flutter/.symlinks/
+ios/Flutter/Flutter.podspec
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# JetBrains/IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+macos/Flutter/ephemeral/
+
+# Windows
+windows/Flutter/ephemeral/
+
+# Linux
+linux/Flutter/ephemeral/
+
+# Windows
+windows/Flutter/ephemeral/
